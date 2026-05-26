@@ -10,7 +10,7 @@
 <div align="center">
 
 <!-- ── HERO BANNER ─────────────────────────────────────────────────────────── -->
-<img src="https://capsule-render.vercel.app/api?type=venom&color=0:0f0c29,50:302b63,100:24243e&height=200&section=header&text=Sanjay%20Saraswat&fontSize=70&fontColor=ffffff&fontAlignY=55&animation=fadeIn&desc=AI%20Engineer%20%7C%20Full%20Stack%20Developer%20%7C%20ML%20Enthusiast&descSize=18&descAlignY=78&descColor=a78bfa" width="100%"/>
+<img src="https://capsule-render.vercel.app/api?type=waving&color=gradient&customColorList=24,12,20&height=220&section=header&text=Sanjay%20Saraswat&fontSize=72&fontColor=FFFFFF&fontAlignY=45&animation=fadeIn&desc=AI%20Engineer%20%E2%80%A2%20Computer%20Vision%20%E2%80%A2%20Full%20Stack%20Developer&descSize=19&descAlignY=70&descColor=C4B5FD" width="100%"/>
 
 <!-- ── ANIMATED TYPING ─────────────────────────────────────────────────────── -->
 <a href="https://git.io/typing-svg">
@@ -28,7 +28,7 @@
 <br/>
 
 ![Profile Views](https://komarev.com/ghpvc/?username=SanjaySaraswat0&style=for-the-badge&color=7c3aed&label=PROFILE+VIEWS)
-![Followers](https://img.shields.io/github/followers/SanjaySaraswat0?style=for-the-badge&color=7c3aed&labelColor=0d1117&label=FOLLOWERS)
+[![GitHub followers](https://img.shields.io/github/followers/SanjaySaraswat0?label=FOLLOWERS&style=for-the-badge&color=7c3aed&labelColor=0d1117&logo=github&logoColor=white)](https://github.com/SanjaySaraswat0)
 
 </div>
 
